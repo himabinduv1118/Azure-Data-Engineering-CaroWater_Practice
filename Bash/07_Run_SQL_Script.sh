@@ -70,3 +70,36 @@ fi
 echo "================================"
 echo "   Practice Completed"
 echo "================================"
+
+
+
+#!/bin/bash
+
+echo "================================"
+echo "   SQL Script Practice"
+echo "================================"
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+SQL_DIR="$PROJECT_DIR/SQL"
+
+for SQL_FILE in "$SQL_DIR"/*.sql
+do
+    if [ -f "$SQL_FILE" ]; then
+        echo ""
+        echo "SQL file found: $(basename "$SQL_FILE")"
+
+        echo "Total lines:"
+        wc -l "$SQL_FILE"
+
+        echo "SQL Content:"
+        cat "$SQL_FILE"
+
+        echo "--------------------------------"
+    fi
+done
+
+echo "================================"
+echo "   Practice Completed"
+echo "================================"
