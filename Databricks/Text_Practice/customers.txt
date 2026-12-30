@@ -1,0 +1,6 @@
+101,Ravi,Hyderabad
+102,Priya,Vijayawada
+103,Kumar,Hyderabad
+104,Anjali,Chennai
+105,Suresh,Bangalore
+106,Meena,Hyderabad
